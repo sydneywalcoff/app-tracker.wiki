@@ -1,0 +1,6 @@
+# The App
+
+## Deployment
+Our deployment is based currently using a CI/CD integration between Github and Heroku. Deployments are triggered by pushes to the `main` branch.
+
+As of November 2, 2024, AppTrack is using the heroku-24 stack.
